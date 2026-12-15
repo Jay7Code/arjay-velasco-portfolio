@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arjay Velasco | IT Support &amp; Technology Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Arjay Velasco — BS Information Technology graduate from Pangasinan State University – Bayambang Campus. Aspiring IT Support Technician & Desktop Support Specialist with hands-on troubleshooting, networking, systems administration, and web development experience."
+    />
+    <meta
+      name="keywords"
+      content="Arjay Velasco, IT Support Technician, Desktop Support Specialist, Helpdesk, IT Associate, BS Information Technology, Networking, Web Development, Marikina City"
+    />
+    <meta name="author" content="Arjay Velasco" />
+    <meta property="og:title" content="Arjay Velasco | IT Support & Technology Portfolio" />
+    <meta
+      property="og:description"
+      content="Aspiring IT Support Technician & Desktop Support Specialist with hands-on exposure to troubleshooting, networking, systems administration, and web development."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+          } else {
+            root.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#070b14] dark:text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
